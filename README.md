@@ -1,1 +1,2 @@
-# Expos-metros-y-exposici-n
+# Expos-metros-y-exposición
+En casi todas las cámaras réflex el exposímetro, es decir, el instrumento de medida de la intensidad luminosa, «lee» a través del objetivo la luminosidad de la escena encuadrada (sistema TTL); en algunos modelos la lectura tiene lugar en tiempo real directamente sobre la película durante la exposición (esto sucede siempre cuando se usa un flash dedicado TTL). En cambio, en los demás tipos de cámaras, la lectura se realiza por medio de una célula fotoeléctrica que llevan por delante, lo que implica una menor precisión y la posibilidad de que se produzcan errores en ciertos casos.
